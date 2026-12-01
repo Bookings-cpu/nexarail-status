@@ -1,10 +1,10 @@
 {
   "chain_id": "nexarail-mainnet-2",
   "app_version": "0.37.16",
-  "height": 2964564,
-  "block_time": "2026-12-01T21:31:40.708813157Z",
+  "height": 2964680,
+  "block_time": "2026-12-01T21:36:37.653019511Z",
   "catching_up": false,
-  "peers": 20,
+  "peers": 21,
   "active_validators": 23,
   "total_bonded_unxrl": "28740648868056",
   "faucet_unxrl": 158033609253759,
@@ -132,5 +132,5 @@
   "binary_url": "https://github.com/Bookings-cpu/nexarail/releases/download/mainnet-genesis-nexarail-mainnet-2/nexaraild-linux-amd64",
   "min_gas_price": "0.001unxrl",
   "note": "Fresh relaunch on Hetzner Cloud after the August 2026 outage. New chain-id, new genesis, real tokenomics.",
-  "updated_at": "2026-12-01T21:31:44Z"
+  "updated_at": "2026-12-01T21:36:51Z"
 }
